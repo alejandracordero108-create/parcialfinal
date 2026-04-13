@@ -1,0 +1,583 @@
+*{margin: 0;
+padding: 0;}
+
+#contenedor{background: #FFFFFF;
+	width: 900px;
+	margin: auto;
+	height: auto;}
+
+#menu{background: #c87286;
+	height: 90px;
+	position: fixed;
+	width: 900px;
+	right: 510px;}
+
+#articulo1{background: #000000;
+	height: 900px;}
+
+#articulo2{background: #f9d9e7;
+	height: 900px;}
+
+#articulo3{background: #c87286;
+	height: 900px;}
+
+#articulo4{background: #f9d9e7;
+	height: 900px;}
+
+#articulo5{background: #f9d9e7;
+	height: 250px;
+	top: 3550px;
+	width: 900px;
+	position: absolute;}
+
+
+
+.logo{width: 150px;
+	position: fixed;
+	right: 540px;
+	top: -30px;}
+
+
+.textobarra{text-align: center;
+	position: fixed;
+	right: 730px;
+	top: 32px;}
+
+#menu a {text-align: center;
+  text-decoration: none;
+  padding: 25px;
+ color: #FFFFFF;
+font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	font-weight: 900;}
+
+#menu a:link{color: #8b3051;}
+#menu a:visited{color: #FFFFFF;}
+#menu a:hover{background: #f9d9e7;}
+
+
+.sm{width: 900px;
+	height: 900px;}
+
+#contenedorslider{width: 900px;
+	 ;overflow: hidden;}
+
+#contenedorslider ul{list-style: none;
+	width: 2800px;
+	display: flex;
+	animation: slide 36s infinite alternate;}
+
+@keyframes slide {
+  0% { margin-left: 0px; }
+  17% { margin-left: 0px; }
+
+  18% { margin-left: -900px; }
+  34% { margin-left: -900px; }
+
+  35% { margin-left: -1800px; }
+  51% { margin-left: -1800px; }
+
+  52% { margin-left: -2700px; }
+  68% { margin-left: -2700px; }
+
+  69% { margin-left: -3600px; }
+  85% { margin-left: -3600px; }
+
+  86% { margin-left: -4500px; }
+  100% { margin-left: -4500px; }
+}
+
+
+.textoslide {text-align: center; top: 500px;
+width: 900px;
+position: absolute;
+}
+
+.bienvenidos{font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";font-weight: normal; font-size: 60px; color: #FFFFFF;}
+
+.paraiso{font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";font-weight: bold;font-size: 40px;color: #FFFFFF;}
+
+.logo2{width: 600px;
+	position: absolute;
+	left: 650px;
+	top:100px;text-align: center;}
+
+.GALLETAS{text-align: center; 
+	top: 1020px;
+	width: 900px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#c87286;
+	font-size: 50px; 
+}
+
+.menu1 img{width: 250px;
+       height: 250px;}
+
+.menu2 img{width: 250px;
+       height: 250px;}
+
+.menu3 img{width: 250px;
+       height: 250px;}
+
+.menu1 {width: 250px;
+       height: 250px;
+       top: 1120px;
+       position: absolute;
+       right: 1120px;}
+
+.menu2 {width: 250px;
+       height: 250px;
+       top: 1120px;
+       position: absolute;
+       right: 835px; text-align: center;}
+
+.menu3 {width: 250px;
+       height: 250px;
+       top: 1120px;
+       position: absolute;
+       right: 550px;}
+
+.menu1 {transition-property: transform;
+	transition-duration: 0.3s;
+	transition-delay: 0s;
+	box-shadow: 0px 15px 30px rgba(0,0,0,0.3);}
+
+.menu2 {transition-property: transform;
+	transition-duration: 0.3s;
+	transition-delay: 0s;
+	box-shadow: 0px 15px 30px rgba(0,0,0,0.3);}
+
+.menu3 {transition-property: transform;
+	transition-duration: 0.3s;
+	transition-delay: 0s;
+	box-shadow: 0px 15px 30px rgba(0,0,0,0.3);}
+
+
+.menu1:hover{transform: scaleX(1.2)translateY(-5px)}
+.menu2:hover{transform: scaleX(1.2)translateY(-5px)}
+.menu3:hover{transform: scaleX(1.2)translateY(-5px)}
+
+
+.milk{width: 250px;
+       height: 250px;
+       top: 1400px;
+       position: absolute;
+       right: 1120px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 20px; 
+	text-align: center;
+	color: #000000; 
+	font-weight: 600; }
+
+.parrafo1{width: 250px;
+       height: 250px;
+       top: 1440px;
+       position: absolute;
+       right: 1120px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 25px; 
+	text-align: center;
+	color:#c87286; 
+	animation-name: aparecer;
+	animation-duration: 3s; }
+
+.pink{width: 250px;
+       height: 250px;
+       top: 1400px;
+       position: absolute;
+       right: 835px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 20px; 
+	text-align: center;
+	color: #000000; 
+	font-weight: 600; }
+
+.parrafo2{width: 250px;
+       height: 250px;
+       top: 1440px;
+       position: absolute;
+       right: 835px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 25px; 
+	text-align: center;
+	color:#c87286; 
+	animation-name: aparecer;
+	animation-duration: 3s; }
+
+.peanut{width: 250px;
+       height: 250px;
+       top: 1400px;
+       position: absolute;
+       right: 550px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 20px; 
+	text-align: center;
+	color: #000000; 
+	font-weight: 600; }
+
+.parrafo3{width: 250px;
+       height: 250px;
+       top: 1440px;
+       position: absolute;
+       right: 550px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 25px; 
+	text-align: center;
+	color:#c87286;
+	animation-name: aparecer;
+	animation-duration: 3s;  }
+
+
+@keyframes aparecer {0%{opacity: 0;transform: translateY(20px);}50%{opacity: 0.5;transform: translateY(10px)}100%{opacity: 1;transform: translateY(0px)}}
+
+
+.ordena1 {background-color: #c87286;
+        width: 150px;
+        height: 50px;
+        top: 1660px;
+        position: absolute;
+        right: 1180px;
+	justify-content: center;
+	display: flex;
+	align-items: center;
+	box-shadow: 0px 15px 30px rgba(0,0,0,0.3);}
+
+
+.ordena1 a{text-decoration: none; font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";font-size: 15px;color: #FFFFFF;
+text-align: center;}
+
+.ordena2 {background-color: #c87286;
+        width: 150px;
+        height: 50px;
+        top: 1660px;
+        position: absolute;
+        right: 885px;
+	justify-content: center;
+	display: flex;
+	align-items: center;
+	box-shadow: 0px 15px 30px rgba(0,0,0,0.3);}
+
+
+.ordena2 a{text-decoration: none; font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";font-size: 15px;color: #FFFFFF;
+text-align: center;}
+
+
+.ordena3 {background-color: #c87286;
+        width: 150px;
+        height: 50px;
+        top: 1660px;
+        position: absolute;
+        right: 600px;
+	justify-content: center;
+	display: flex;
+	align-items: center;
+	box-shadow: 0px 15px 30px rgba(0,0,0,0.3);}
+
+
+.ordena3 a{text-decoration: none; font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";font-size: 15px;color: #FFFFFF;
+text-align: center;}
+
+.Sobre{top: 1920px;
+	width: 900px; 
+	right: 470px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#f9d9e7;
+	font-size: 50px;animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+.texto1{width: 470px;
+       height: 250px;
+       top: 1985px;
+       position: absolute;
+       right: 900px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 25px; 
+	text-align: justify;
+	color:#FFFFFF;
+	animation-name: aparecer;
+	animation-duration: 3s; }
+
+.mision{top: 2220px;
+	width: 900px; 
+	right: 470px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#f9d9e7;
+	font-size: 30px;
+	animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+.texto2{width: 470px;
+       height: 250px;
+       top: 2265px;
+       position: absolute;
+       right: 900px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 25px; 
+	text-align: justify;
+	color:#FFFFFF;
+	animation-name: aparecer;
+	animation-duration: 3s; }
+
+.vision{top: 2385px;
+	width: 900px; 
+	right: 470px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#f9d9e7;
+	font-size: 30px;
+	animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+.texto3{width: 470px;
+       height: 250px;
+       top: 2435px;
+       position: absolute;
+       right: 900px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 25px; 
+	text-align: justify;
+	color:#FFFFFF; 
+	animation-name: aparecer;
+	animation-duration: 3s;}
+
+.video{width: 300px;
+	height: 645px;
+	top: 1920px;
+	position: absolute;
+     right: 550px;}
+
+
+.Clientes{text-align: center; 
+	top: 2830px;
+	width: 900px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#c87286;
+	font-size: 30px; 
+}
+
+.pregunta1{top: 2920px;
+	width: 400px; 
+	right: 960px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#c87286;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 2s; 
+}
+
+.respuesta1{top: 2990px;
+	width: 350px; 
+	right: 1010px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bold; 
+	color:#FFFFFF;text-align: justify;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+.pregunta2{top: 3100px;
+	width: 400px; 
+	right: 960px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#c87286;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 2s; 
+}
+
+.respuesta2{top: 3170px;
+	width: 350px; 
+	right: 1010px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bold; 
+	color:#FFFFFF;text-align: justify;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+.pregunta3{top: 3100px;
+	width: 400px; 
+	right: 530px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#c87286;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 2s; 
+}
+
+.respuesta3{top: 3170px;
+	width: 350px; 
+	right: 580px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bold; 
+	text-align: justify;
+	color:#FFFFFF;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+.pregunta4{top: 2920px;
+	width: 400px; 
+	right: 530px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#c87286;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 2s; 
+}
+
+
+
+.respuesta4{top: 2990px;
+	width: 350px; 
+	right: 580px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bold; 
+	text-align: justify;
+	color:#FFFFFF;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+
+.pregunta5{top: 3300px;
+	width: 400px; 
+	right: 960px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bolder; 
+	color:#c87286;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 2s; 
+}
+
+.respuesta5{top: 3370px;
+	width: 350px; 
+	right: 1010px;
+	position: absolute; 
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-weight: bold; 
+	text-align: justify;
+	color:#FFFFFF;
+	font-size: 20px;
+	animation-name: aparecer;
+	animation-duration: 3s; 
+}
+
+.imagenpreguntas img{width: 400px;
+       height: 220px;}
+
+
+.imagenpreguntas {width: 400px;
+       height: 220px;
+       top: 3305px;
+       position: absolute;
+       right: 550px; text-align: center;
+	animation-name: aparecer;
+	animation-duration: 2s; }
+
+
+.anuncio img{width: 500px;
+	height: 150px;}
+
+.anuncio{width: 900px;
+       height: 150px;
+       top: 0px;
+       position: absolute; 
+	text-align: center }
+
+
+footer{
+    background: #000000;
+    width: 900px;
+    height: 150px;
+    margin: auto;
+    position: absolute;
+    top:3740px ;
+   
+}
+
+.redessociales{
+    width: 900px;
+    height: 150px;right: -300px;
+    margin: auto;
+    position: absolute;
+    top:20px ; 
+	text-align: center;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif"; 
+ 
+}
+
+.redessociales p{text-align: center;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	position: absolute;
+	color: white;
+	font-size: 30px;
+	font-weight: bold;}
+
+.logoin img{width: 70px;
+	height: 70px;}
+
+.logoin{position: absolute;
+	top: 60px;
+	right: 290px;}
+
+.logofa img{width: 85px;
+	height: 85px;}
+
+.logofa{position: absolute;
+	top: 55px;
+	right: 380px;}
+
+.logotiktok img
+{width: 85px;
+	height: 85px;}
+
+.logotiktok{position: absolute;
+	top: 55px;
+	right: 480px;}
+
+.logoyu img{width: 85px;
+	height: 85px;}
+
+.logoyu{position: absolute;
+	top: 50px;
+	right: 580px;}
+
+#imgpie{position: absolute;
+	top: 40px;
+	right: 780px;
+	width: 90px;
+	height: 90px;}
+
+
+
+

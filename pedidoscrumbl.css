@@ -1,0 +1,59 @@
+/* CSS Document */
+*{margin: 0;
+padding: 0;}
+
+#contenedor{background: #f9d9e7;
+	width: 900px;
+	margin: auto;
+	height:1200px;}
+
+.caja4{background: #C9EAD8;
+	width: 900px;
+	text-align: center;
+	padding-top: 15px;
+	border-bottom: dotted 20px #FFFFFF; 
+	border-top: dotted 20px #FFFFFF;
+	border-left: double 10px #FFFFFF;
+	border-right: double 20px #FFFFFF;
+	;right: 600px;position: absolute;}
+
+.table{border: 6px;
+	color: #c87286;position: absolute;top: 80px;
+	right: 600px;}
+
+.texto1{text-align: left; 
+	padding-top: 15px;}
+
+.texto2{text-align: left; 
+	padding-top: 15px;}
+
+.titulo{text-align: center;
+	color: #c87286;top: 30px;
+	position: absolute;
+	right: 600px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+	font-size: 25px;}
+
+.boton{position: absolute;
+       top: 1050px;
+       left: 700px}
+
+
+.mapa{width: 600px;
+	height: 300px;
+	top: 700px;
+	right: 425px;
+	position: absolute;}
+
+.gif img{width: 300px;
+         height: 200px;
+         top: 40px;
+         position: absolute;
+         right: 40px;}
+
+.gif{width: 200px;
+      height: 200px;
+      top: 320px; 
+      position: absolute;
+      right: 300px}
+
